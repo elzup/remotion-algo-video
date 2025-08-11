@@ -1,0 +1,25 @@
+{
+  "name": "remotion-algo-video",
+  "version": "1.0.0",
+  "description": "Algorithm visualization videos with Remotion",
+  "main": "index.js",
+  "scripts": {
+    "dev": "remotion preview",
+    "build": "remotion render",
+    "upgrade": "remotion upgrade"
+  },
+  "keywords": ["remotion", "video", "algorithm", "visualization"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^4.9.0"
+  }
+}
