@@ -1,7 +1,8 @@
-import React, { useMemo } from "react";
+import React from "react";
 import { useCurrentFrame, useVideoConfig } from "remotion";
+import { useSortedNumbers } from "./hooks/useSortedNumbers";
 
-interface NumberDisplayProps {
+export interface NumberDisplayProps {
   totalNumbers: number;
   maxValue: number;
 }
@@ -13,19 +14,7 @@ export const NumberDisplay: React.FC<NumberDisplayProps> = ({
   const frame = useCurrentFrame();
   const { width, height, fps } = useVideoConfig();
 
-  // Generate 600 sparse random numbers from 1 to 10000 and sort them
-  const sortedNumbers = useMemo(() => {
-    const numbers = new Set<number>();
-    
-    // Generate sparse random numbers
-    while (numbers.size < totalNumbers) {
-      const randomNum = Math.floor(Math.random() * maxValue) + 1;
-      numbers.add(randomNum);
-    }
-    
-    // Convert to array and sort
-    return Array.from(numbers).sort((a, b) => a - b);
-  }, [totalNumbers, maxValue]);
+  const sortedNumbers = useSortedNumbers({ totalNumbers, maxValue });
 
   // Calculate which number to display based on current frame
   // Each second (30 frames) shows one number

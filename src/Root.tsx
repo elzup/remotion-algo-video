@@ -1,7 +1,7 @@
 import { Composition } from "remotion";
 import { NumberDisplay } from "./NumberDisplay";
 
-export const RemotionRoot: React.FC = () => {
+export const RemotionRoot = () => {
   return (
     <>
       <Composition
