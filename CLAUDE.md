@@ -1,5 +1,9 @@
 # CLAUDE.md
 
+## .cursor/rules/
+
+./cursor/rules/\*.md を参照してください。
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
@@ -22,7 +26,7 @@ npm install
 ## Project Structure
 
 - `src/Root.tsx` - Remotion composition configuration
-- `src/SortingVisualization.tsx` - Main number display component
+- `src/NumberDisplay.tsx` - Main number display component
 - `src/index.ts` - Entry point
 - `remotion.config.ts` - Remotion configuration
 - `tsconfig.json` - TypeScript configuration
@@ -38,16 +42,19 @@ npm install
 ## Key Implementation Details
 
 ### Number Generation
+
 - Uses `Set` to ensure uniqueness
 - Generates sparse random numbers in 1-10000 range
 - Pre-sorted in ascending order using `Array.sort()`
 
 ### Timing Logic
+
 - Frame-based calculation: `Math.floor(frame / fps)` determines current number index
 - `useMemo` ensures consistent number set across re-renders
 
 ### Component Props
-- `totalNumbers: 600` - Total count of numbers to display  
+
+- `totalNumbers: 600` - Total count of numbers to display
 - `maxValue: 10000` - Maximum value for random number generation
 
 ## VS Code Configuration

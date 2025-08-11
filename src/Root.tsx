@@ -1,12 +1,12 @@
 import { Composition } from "remotion";
-import { SortingVisualization } from "./SortingVisualization";
+import { NumberDisplay } from "./NumberDisplay";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
         id="NumberDisplay"
-        component={SortingVisualization}
+        component={NumberDisplay}
         durationInFrames={18000}
         fps={30}
         width={1920}

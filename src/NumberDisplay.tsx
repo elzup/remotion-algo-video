@@ -6,7 +6,7 @@ interface NumberDisplayProps {
   maxValue: number;
 }
 
-export const SortingVisualization: React.FC<NumberDisplayProps> = ({
+export const NumberDisplay: React.FC<NumberDisplayProps> = ({
   totalNumbers,
   maxValue,
 }) => {
